@@ -1,5 +1,5 @@
 // Replace this placeholder with the email address you want customers to contact.
-const BUSINESS_EMAIL = "your-email@example.com";
+const BUSINESS_EMAIL = "waypointremote@gmail.com";
 
 const menuButton = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
