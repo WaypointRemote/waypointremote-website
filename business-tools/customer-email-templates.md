@@ -25,7 +25,7 @@ Kind regards,
 Jay  
 WaypointRemote  
 waypointremote@gmail.com  
-https://waypointremote.pages.dev/
+https://waypointremote.uk/
 
 ## 2. Quote and order confirmation
 
@@ -57,7 +57,7 @@ Kind regards,
 Jay  
 WaypointRemote  
 waypointremote@gmail.com  
-https://waypointremote.pages.dev/
+https://waypointremote.uk/
 
 ## 3. Draft ready for customer review
 
@@ -104,7 +104,7 @@ Kind regards,
 Jay  
 WaypointRemote  
 waypointremote@gmail.com  
-https://waypointremote.pages.dev/
+https://waypointremote.uk/
 
 ---
 
