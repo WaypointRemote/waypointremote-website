@@ -17,3 +17,21 @@
 .guide-offer ul{padding-left:18px;line-height:1.9;margin-bottom:0}
 .guide-price-note{font-size:10px;color:#7b8997;max-width:850px;margin:0 0 24px}
 @media(max-width:650px){.guide-offer-grid{grid-template-columns:1fr}}
+
+
+/* Seabreeze Cottage guest-guide showcase */
+.guest-sample-showcase{display:grid;grid-template-columns:.82fr 1.18fr;gap:36px;align-items:center;margin:38px 0 24px;padding:28px;background:#f6f8fa;border:1px solid #e4eaf0;border-radius:6px}
+.guest-sample-copy h3{font:800 25px/1.2 var(--display);letter-spacing:-.8px;margin:13px 0}
+.guest-sample-copy p{font-size:12px;color:var(--muted);line-height:1.8}
+.guest-sample-copy .sample-note{font-size:10px;color:#7b8997}
+.guest-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.guest-preview{display:block;background:#fff;border:1px solid #dce5eb;padding:7px;border-radius:4px;box-shadow:0 8px 22px rgba(19,43,63,.07);transition:transform .2s}
+.guest-preview:hover{transform:translateY(-4px)}
+.guest-preview img{display:block;width:100%;height:auto;aspect-ratio:595/842;object-fit:cover;object-position:top}
+.guest-preview span{display:block;font-size:8px;font-weight:700;letter-spacing:.7px;color:#168e80;padding:9px 2px 3px}
+.guest-sample-cta{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:20px 24px;background:#10243a;color:#fff;border-radius:5px}
+.guest-sample-cta p{font-size:12px;color:#c1ced8;margin:0;line-height:1.7}
+.guest-sample-cta strong{color:#fff}
+.portfolio-guide-showcase{grid-template-columns:1.1fr .9fr}
+@media(max-width:850px){.guest-sample-showcase,.portfolio-guide-showcase{grid-template-columns:1fr;gap:24px}}
+@media(max-width:650px){.guest-sample-showcase{padding:18px;margin:25px 0 18px}.guest-preview-grid{gap:7px}.guest-preview{padding:4px}.guest-preview span{font-size:7px}.guest-sample-cta{align-items:flex-start;flex-direction:column;padding:18px}}
