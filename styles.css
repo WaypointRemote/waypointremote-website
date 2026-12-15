@@ -19,7 +19,7 @@
 .guide-offer p,.guide-offer li{font-size:12px;color:var(--muted)}
 .guide-offer ul{padding-left:18px;line-height:1.9;margin-bottom:0}
 .guide-price-note{font-size:10px;color:#7b8997;max-width:850px;margin:0 0 24px}
-@media(max-width:850px){.guide-offer-grid{grid-template-columns:1fr 1fr}.guide-offer-template{grid-column:1 / -1}}
+@media(max-width:850px){.guide-offer-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.guide-offer{padding:20px 16px}.guide-offer h3{font-size:32px}}
 @media(max-width:650px){.guide-offer-grid{grid-template-columns:1fr}.guide-offer-template{grid-column:auto}.guide-template-button{align-self:stretch}}
 
 
