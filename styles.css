@@ -51,3 +51,7 @@
 .guide-template-buy{display:flex;align-items:center;gap:20px;flex-shrink:0}
 .guide-template-buy strong{font:800 28px var(--display);white-space:nowrap}
 @media(max-width:650px){.guide-template-alternative{align-items:flex-start;flex-direction:column;padding:21px;margin-top:25px}.guide-template-buy{width:100%;justify-content:space-between;gap:12px}.guide-template-buy .button{flex:1}}
+
+
+/* Smaller starting-price label in guest guide cards */
+.price-from{font-size:.42em;font-weight:600;letter-spacing:0;vertical-align:baseline;display:inline-block;margin-right:2px}
