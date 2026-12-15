@@ -9,14 +9,18 @@
 
 
 /* Featured guest-guide offer */
-.guide-offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:850px;margin:28px 0}
+.guide-offer-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:28px 0}
 .guide-offer{border:1px solid var(--line);border-radius:5px;padding:28px;background:#fff}
 .guide-offer-featured{border-top:3px solid var(--teal);padding-top:26px;box-shadow:0 12px 35px rgba(19,43,63,.06)}
+.guide-offer-template{background:#eef7f6;border-color:#d8ebe7;display:flex;flex-direction:column}
+.guide-offer-template h3{color:#168e80}
+.guide-template-button{margin-top:auto;align-self:flex-start;padding:12px 15px;gap:12px}
 .guide-offer h3{font:800 38px var(--display);letter-spacing:-1px;margin:12px 0}
 .guide-offer p,.guide-offer li{font-size:12px;color:var(--muted)}
 .guide-offer ul{padding-left:18px;line-height:1.9;margin-bottom:0}
 .guide-price-note{font-size:10px;color:#7b8997;max-width:850px;margin:0 0 24px}
-@media(max-width:650px){.guide-offer-grid{grid-template-columns:1fr}}
+@media(max-width:850px){.guide-offer-grid{grid-template-columns:1fr 1fr}.guide-offer-template{grid-column:1 / -1}}
+@media(max-width:650px){.guide-offer-grid{grid-template-columns:1fr}.guide-offer-template{grid-column:auto}.guide-template-button{align-self:stretch}}
 
 
 /* Seabreeze Cottage guest-guide showcase */
